@@ -18,7 +18,7 @@ Os dados ficam em `data/dailytask.db`. Diagnóstico: `/api/health`.
 4. Defina `JWT_SECRET` (texto longo aleatório) e `TZ_APP=America/Fortaleza`.
 Sem disco, o arquivo do banco é apagado a cada deploy/reinício.
 
-## Vercel (os dados NÃO persistem)
+## Vercel 
 A Vercel não tem disco permanente: o SQLite fica em `/tmp` e é perdido. Serve só para demonstração.
 Para dados permanentes, use o Render (ou um banco hospedado, como Turso/libSQL).
 
