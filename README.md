@@ -1,4 +1,5 @@
 # Daily Task (SQLite)
+Projeto Integrando 2 Grupo 1 UAPI-UESPI
 
 Node + SQLite nativo (`node:sqlite`). **Sem dependências** (não precisa de `npm install`) e **sem Firebase**.
 Requer **Node 22.13 ou superior**.
